@@ -1,0 +1,6 @@
+System Update|The system will be under maintenance on Saturday.|2025-10-08|2025-10-10|Supervisor
+Student Maintenance|Maintenance begin on 3 Oct, Sunday|2025-10-03|2025-10-04|Student
+System Maintenance for student|Maintenance begin on 3 Oct 2025, Sunday.|2025-10-03|2025-10-05|Student
+Student Maintenance|Maintenance begin on 3 Oct, Sunday|2025-10-01|2025-10-04|Student,Faculty Admin
+Student Maintenance|Maintenance begin on 3 Oct, Sunday|2025-10-01|2025-10-04|Student,Supervisor
+System maintenance for student|System down for 10 mins

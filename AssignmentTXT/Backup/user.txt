@@ -1,0 +1,10 @@
+ST001,Shi Xuen,shixuen@gmail.com,Shixuen_1234,Student,Diploma in ICT,UCDF2409,Active,0
+ST002,Jehherne,jehherne@gmail.com,Jehherne_1234,Student,Diploma in ICT(SE),UCDF2408,Active,0
+ST003,Zayden,zayden@gmail.com,Zayden_1234,Student,Diploma in BSA,UCDF2411,Active,0
+SP001,Chanelle,chanelle@gmail.com,Chanelle_1234,Supervisor,N/A,N/A,Active,0
+SP002,Alicia,alicia@gmail.com,Alicia_1234,Supervisor,N/A,N/A,Active,0
+SP003,Zoey,zoey@gmail.com,Zoey_12345,Supervisor,N/A,N/A,Active,1
+FA002,Wenyong,wenyong@gmail.com,Wenyong_1234,Faculty Admin,N/A,N/A,Active,0
+FA003,Yeedong,yeedong@gmail.com,Yeedong_1234,Faculty Admin,N/A,N/A,Active,0
+SA001,Tze Ying,tzeying@gmail.com,Tzeying_1234,System Admin,N/A,N/A,Active,0
+ST004,Kenny,kenny123@gmail.com,Kenny_1234,Student,Diploma in ICT,UCDF2409,Active,0

@@ -1,0 +1,16 @@
+Assigned Students:
+UCDF2409,SP001,Chanelle,ST001,Shi Xuen,SYAD
+UCDF2408,SP001,Chanelle,ST002,Jehherne,SYAD
+UCDF2408,SP001,Chanelle,ST002,Jehherne,OOP
+
+Pending Requests:
+S001,Alice,Python,2025-10-05,10:00 AM,Pending
+S002,Bob,Database,2025-10-06,11:00 AM,Pending
+S003,Charlie,Java,2025-10-05,12:00 PM,Pending
+
+Available Slots:
+Slot1,2025-10-07,10:00 AM,Available
+Slot2,2025-10-07,11:00 AM,Available
+
+Feedback:
+SP001, hi

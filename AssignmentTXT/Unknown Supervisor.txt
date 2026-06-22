@@ -1,0 +1,12 @@
+Assigned Students:
+
+Pending Requests:
+S001,Alice,Python,2025-10-05,10:00 AM,Approved
+S002,Bob,Database,2025-10-06,11:00 AM,Approved
+S003,Charlie,Java,2025-10-05,12:00 PM,Pending
+
+Available Slots:
+Slot1,2025-10-07,10:00 AM,Booked
+Slot2,2025-10-07,11:00 AM,Booked
+
+Feedback:
